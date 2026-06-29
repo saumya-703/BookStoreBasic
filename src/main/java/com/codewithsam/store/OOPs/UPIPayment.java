@@ -1,4 +1,4 @@
-package com.codewithsam.store;
+package com.codewithsam.store.OOPs;
 
 public class UPIPayment implements PaymentService{
     @Override
